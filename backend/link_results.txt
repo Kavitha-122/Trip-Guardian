@@ -1,0 +1,11 @@
+USERS (Role: driver):
+UID:695e5fc4fc8d36f84bdcbe68 Name:Test Driver Email:test_driver@example.com
+UID:695e633e4bca68fd558460f0 Name:Rajesh kumar Email:rajeshkumar@gmail.com
+
+LINKING RESULTS:
+Linked Driver:Rajesh Kumar to User:rajeshkumar@gmail.com
+NO MATCH for Driver:Amit Sharma
+NO MATCH for Driver:Vikram Singh
+NO MATCH for Driver:Suresh Patel
+NO MATCH for Driver:Mohammed Ali
+NO MATCH for Driver:Ravi Verma

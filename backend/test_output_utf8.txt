@@ -1,0 +1,89 @@
+﻿[dotenv@17.2.3] injecting env (4) from .env -- tip: ΓÜÖ∩╕Å  specify custom .env file path with { path: '/custom/path/.env' }
+Testing banglore to mysore...
+Hits for "banglore": [
+  {
+    name: 'Banglore Bakery',
+    city: 'Jayaprakash Nagar',
+    state: 'Andhra Pradesh',
+    osm_value: 'fast_food',
+    osm_key: 'amenity',
+    point: { lat: 15.9180817, lng: 80.4965954 }
+  },
+  {
+    name: 'Banglore Bakers',
+    city: 'patancheru',
+    state: 'Telangana',
+    osm_value: 'bakery',
+    osm_key: 'shop',
+    point: { lat: 17.529758, lng: 78.2641518 }
+  },
+  {
+    name: 'Sagar banglore bakery',
+    city: 'Ghanpur',
+    state: 'Telangana',
+    osm_value: 'bakery',
+    osm_key: 'shop',
+    point: { lat: 17.854448, lng: 79.3756971 }
+  },
+  {
+    name: 'Banglore Bakery',
+    city: 'Latur',
+    state: 'Maharashtra',
+    osm_value: 'bakery',
+    osm_key: 'shop',
+    point: { lat: 18.3995762, lng: 76.5837173 }
+  },
+  {
+    name: 'Ruchi Banglore Bakery',
+    city: 'Sircilla',
+    state: 'Telangana',
+    osm_value: 'bakery',
+    osm_key: 'shop',
+    point: { lat: 18.3903609, lng: 78.8087788 }
+  }
+]
+Hits for "mysore": [
+  {
+    name: 'Mysore Palace',
+    city: 'Mysore',
+    state: 'Karnataka',
+    osm_value: 'yes',
+    osm_key: 'building',
+    point: { lat: 12.3052915, lng: 76.6539249338108 }
+  },
+  {
+    name: 'Mysore Palace',
+    city: 'Mysore',
+    state: 'Karnataka',
+    osm_value: 'castle',
+    osm_key: 'historic',
+    point: { lat: 12.30521965, lng: 76.65538462991165 }
+  },
+  {
+    name: 'University of Mysore',
+    city: 'Mysuru',
+    state: 'Karnataka',
+    osm_value: 'university',
+    osm_key: 'amenity',
+    point: { lat: 12.3059327, lng: 76.6403691962083 }
+  },
+  {
+    name: 'Mysore Mandakalli Airport',
+    city: 'Marashe',
+    state: 'Karnataka',
+    osm_value: 'aerodrome',
+    osm_key: 'aeroway',
+    point: { lat: 12.23020605, lng: 76.65265934350887 }
+  },
+  {
+    name: 'Mysuru',
+    city: undefined,
+    state: 'Karnataka',
+    osm_value: 'city',
+    osm_key: 'place',
+    point: { lat: 12.3051828, lng: 76.6553609 }
+  }
+]
+banglore: { lat: 15.9180817, lng: 80.4965954 } Banglore Bakery Jayaprakash Nagar Andhra Pradesh
+mysore: { lat: 12.3051828, lng: 76.6553609 } Mysuru undefined Karnataka
+Distance (km): 704.6314520000001

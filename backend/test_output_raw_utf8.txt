@@ -1,0 +1,172 @@
+﻿[dotenv@17.2.3] injecting env (4) from .env -- tip: ΓÜÖ∩╕Å  override existing env vars with { override: true }
+{
+  "hits": [
+    {
+      "point": {
+        "lat": 15.9180817,
+        "lng": 80.4965954
+      },
+      "name": "Banglore Bakery",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "Jayaprakash Nagar",
+      "state": "Andhra Pradesh",
+      "street": "National Highway 216",
+      "postcode": "522101",
+      "osm_id": 12848067461,
+      "osm_type": "N",
+      "osm_key": "amenity",
+      "osm_value": "fast_food"
+    },
+    {
+      "point": {
+        "lat": 17.529758,
+        "lng": 78.2641518
+      },
+      "name": "Banglore Bakers",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "patancheru",
+      "state": "Telangana",
+      "postcode": "502319",
+      "osm_id": 7244233136,
+      "osm_type": "N",
+      "osm_key": "shop",
+      "osm_value": "bakery"
+    },
+    {
+      "point": {
+        "lat": 17.854448,
+        "lng": 79.3756971
+      },
+      "name": "Sagar banglore bakery",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "Ghanpur",
+      "state": "Telangana",
+      "postcode": "506345",
+      "osm_id": 9903924272,
+      "osm_type": "N",
+      "osm_key": "shop",
+      "osm_value": "bakery"
+    },
+    {
+      "point": {
+        "lat": 18.3995762,
+        "lng": 76.5837173
+      },
+      "name": "Banglore Bakery",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "Latur",
+      "state": "Maharashtra",
+      "street": "Main Road Latur",
+      "postcode": "413512",
+      "osm_id": 11210318568,
+      "osm_type": "N",
+      "osm_key": "shop",
+      "osm_value": "bakery"
+    },
+    {
+      "point": {
+        "lat": 18.3903609,
+        "lng": 78.8087788
+      },
+      "name": "Ruchi Banglore Bakery",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "Sircilla",
+      "state": "Telangana",
+      "postcode": "505301",
+      "osm_id": 6840090683,
+      "osm_type": "N",
+      "osm_key": "shop",
+      "osm_value": "bakery"
+    },
+    {
+      "point": {
+        "lat": 17.5320132,
+        "lng": 78.2653172
+      },
+      "name": "Banglore Bakery",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "patancheru",
+      "state": "Telangana",
+      "street": "MG Road",
+      "postcode": "502319",
+      "osm_id": 7244140144,
+      "osm_type": "N",
+      "osm_key": "shop",
+      "osm_value": "bakery"
+    },
+    {
+      "point": {
+        "lat": 16.5301407,
+        "lng": 80.6376344
+      },
+      "name": "Banglore bakery",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "street": "Singhnagar Flyover",
+      "postcode": "520001",
+      "osm_id": 12860106785,
+      "osm_type": "N",
+      "osm_key": "shop",
+      "osm_value": "bakery"
+    },
+    {
+      "point": {
+        "lat": 18.0056901,
+        "lng": 79.5715088
+      },
+      "name": "Ruchi Banglore Bakery",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "Hanamkonda",
+      "state": "Telangana",
+      "postcode": "506011",
+      "osm_id": 7246508529,
+      "osm_type": "N",
+      "osm_key": "shop",
+      "osm_value": "bakery"
+    },
+    {
+      "point": {
+        "lat": 14.1122044,
+        "lng": 78.1575131
+      },
+      "name": "Banglore Bakery",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "Kadiri",
+      "state": "Andhra Pradesh",
+      "street": "Muncipal office road",
+      "postcode": "515591",
+      "osm_id": 11978170892,
+      "osm_type": "N",
+      "osm_key": "shop",
+      "osm_value": "bakery"
+    },
+    {
+      "point": {
+        "lat": 16.1197364,
+        "lng": 80.1777586
+      },
+      "name": "Banglore Ayyengar",
+      "country": "India",
+      "countrycode": "IN",
+      "city": "Thimmapuram",
+      "state": "Andhra Pradesh",
+      "street": "Chilakaluripeta Main Road",
+      "postcode": "522619",
+      "osm_id": 11694143037,
+      "osm_type": "N",
+      "osm_key": "shop",
+      "osm_value": "bakery"
+    }
+  ],
+  "locale": "default"
+}

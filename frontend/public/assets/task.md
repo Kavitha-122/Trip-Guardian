@@ -1,0 +1,34 @@
+# Trip Guardian AI - Task List
+
+- [x] **Project Setup**
+    - [x] Initialize `frontend` (React + Vite)
+    - [x] Initialize `backend` (Node.js + Express)
+    - [x] Setup concurrent running (concurrently or similar)
+- [x] **Backend Development**
+    - [x] Setup MongoDB connection
+    - [x] Define Schemas (User, Driver, Vehicle, Booking)
+    - [x] Create Auth Routes (Login/Signup - JWT)
+    - [x] Create Vehicle/Driver Routes (CRUD)
+    - [x] Create Booking Routes (Create, Get, Update status)
+- [x] **Frontend - Foundation**
+    - [x] Global Styles (Variables, Reset, Typography)
+    - [x] Setup Routing (React Router)
+    - [x] Create Layout Components (Navbar, Sidebar for Admin)
+- [x] **Frontend - Features**
+    - [x] **Auth**: Login & Signup Pages
+    - [x] **User Dashboard**:
+        - [x] Homepage (Search & Recommendations)
+        - [x] Vehicle Listing Components
+        - [x] Filtering & Sorting
+    - [x] **Booking Flow**:
+        - [x] AI Fare Breakdown Screen
+        - [x] Driver & Vehicle Details Screen
+    - [x] **Tracking**: Trip Tracking Page (Mock Map)
+    - [x] **Admin Dashboard**:
+        - [x] Dashboard Widgets (Stats)
+        - [x] Management Pages (Users, Drivers, Vehicles)
+- [x] **Bug Fixes & Refinement**
+    - [x] Fix Cab Images (Generate local assets)
+    - [x] Implement Login API Integration
+    - [x] Implement Signup API Integration
+    - [x] Error Handling & Success Notifications

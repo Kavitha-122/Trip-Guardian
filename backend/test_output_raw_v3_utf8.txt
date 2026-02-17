@@ -1,0 +1,4 @@
+﻿[dotenv@17.2.3] injecting env (4) from .env -- tip: ≡ƒôí add observability to secrets: https://dotenvx.com/ops
+Fetching: https://graphhopper.com/api/1/geocode?q=banglore%2C%20India&limit=50&key=SECRET
+Response not OK: 400 Bad Request
+Error body: {"message":"Free packages cannot use a 'limit' parameter higher than 10"}

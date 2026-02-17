@@ -1,0 +1,18 @@
+﻿[dotenv@17.2.3] injecting env (4) from .env -- tip: ≡ƒùé∩╕Å backup and recover secrets: https://dotenvx.com/ops
+Fetching: https://graphhopper.com/api/1/geocode?q=banglore%20city%2C%20India&limit=10&key=SECRET
+Top result: {
+  "point": {
+    "lat": 12.9335752,
+    "lng": 77.6885447
+  },
+  "name": "goldenquadilateral banglore",
+  "country": "India",
+  "countrycode": "IN",
+  "state": "Karnataka",
+  "street": "Service Road",
+  "postcode": "560103",
+  "osm_id": 4447259248,
+  "osm_type": "N",
+  "osm_key": "office",
+  "osm_value": "estate_agent"
+}

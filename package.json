@@ -1,0 +1,20 @@
+{
+  "name": "trip-guardian-ai",
+  "version": "1.0.0",
+  "description": "Trip Guardian AI - Cab Rental Application",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "dev": "npm run start",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "node-fetch": "^3.3.2",
+    "socket.io-client": "^4.8.1"
+  }
+}

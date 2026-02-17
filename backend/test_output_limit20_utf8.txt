@@ -1,0 +1,4 @@
+﻿[dotenv@17.2.3] injecting env (4) from .env -- tip: ≡ƒöÉ prevent committing .env to code: https://dotenvx.com/precommit
+Testing banglore to mysore...
+banglore: Not found   
+mysore: Not found   

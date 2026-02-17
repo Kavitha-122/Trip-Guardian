@@ -1,0 +1,6 @@
+﻿[dotenv@17.2.3] injecting env (4) from .env -- tip: ΓÜÖ∩╕Å  specify custom .env file path with { path: '/custom/path/.env' }
+Verifying banglore to mysore fix...
+No city found for "banglore", trying fallback...
+banglore resolved to: goldenquadilateral banglore undefined Karnataka { lat: 12.9335752, lng: 77.6885447 }
+mysore resolved to: Mysuru undefined Karnataka { lat: 12.3051828, lng: 76.6553609 }
+Distance (km): 156.689821

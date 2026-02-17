@@ -1,0 +1,147 @@
+// Realistic Indian market vehicles with professional car images
+
+
+export const vehicles = [
+    // Hatchbacks
+    {
+        id: 1,
+        model: 'Swift',
+        brand: 'Maruti Suzuki',
+        type: 'Hatchback',
+        fuel: 'Petrol',
+        seats: 5,
+        rating: 4.5,
+        priceDay: 800,
+        ratePerKm: 10,
+        // Using generated image
+        image: '/maruti_swift.png',
+        isPremium: false,
+    },
+    {
+        id: 2,
+        model: 'i20',
+        brand: 'Hyundai',
+        type: 'Hatchback',
+        fuel: 'Petrol',
+        seats: 5,
+        rating: 4.6,
+        priceDay: 900,
+        ratePerKm: 11,
+        // Placeholder
+        image: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=500&q=80',
+        isPremium: false,
+    },
+    {
+        id: 3,
+        model: 'Baleno',
+        brand: 'Maruti Suzuki',
+        type: 'Hatchback',
+        fuel: 'Petrol',
+        seats: 5,
+        rating: 4.4,
+        priceDay: 850,
+        ratePerKm: 10,
+        // Placeholder
+        image: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500&q=80',
+        isPremium: false,
+    },
+
+    // Sedans
+    {
+        id: 4,
+        model: 'Dzire',
+        brand: 'Maruti Suzuki',
+        type: 'Sedan',
+        fuel: 'Petrol',
+        seats: 5,
+        rating: 4.5,
+        priceDay: 1000,
+        ratePerKm: 12,
+        // Placeholder, could not generate
+        image: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=500&q=80',
+        isPremium: false,
+    },
+    {
+        id: 5,
+        model: 'Etios',
+        brand: 'Toyota',
+        type: 'Sedan',
+        fuel: 'Diesel',
+        seats: 5,
+        rating: 4.3,
+        priceDay: 1100,
+        ratePerKm: 12,
+        // Placeholder
+        image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=500&q=80',
+        isPremium: false,
+    },
+    {
+        id: 6,
+        model: 'City',
+        brand: 'Honda',
+        type: 'Sedan',
+        fuel: 'Petrol',
+        seats: 5,
+        rating: 4.7,
+        priceDay: 1200,
+        ratePerKm: 13,
+        // Placeholder
+        image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=500&q=80',
+        isPremium: false,
+    },
+
+    // SUVs / MUVs (Normal)
+    {
+        id: 7,
+        model: 'Ertiga',
+        brand: 'Maruti Suzuki',
+        type: 'SUV',
+        fuel: 'Petrol',
+        seats: 7,
+        rating: 4.4,
+        priceDay: 1400,
+        ratePerKm: 13,
+        image: 'https://images.unsplash.com/photo-1600690465954-f71df4d6b90a?w=500&q=80',
+        isPremium: false,
+    },
+    {
+        id: 8,
+        model: 'Innova Crysta',
+        brand: 'Toyota',
+        type: 'SUV',
+        fuel: 'Diesel',
+        seats: 7,
+        rating: 4.9,
+        priceDay: 2500,
+        ratePerKm: 16,
+        image: 'https://images.unsplash.com/photo-1609521263047-f8f205293f24?w=500&q=80',
+        isPremium: false, // Changed to false as requested for "normal" usage feel, though it's premium
+    },
+    {
+        id: 9,
+        model: 'Scorpio',
+        brand: 'Mahindra',
+        type: 'SUV',
+        fuel: 'Diesel',
+        seats: 7,
+        rating: 4.5,
+        priceDay: 1800,
+        ratePerKm: 14,
+        // Placeholder for Scorpio
+        image: 'https://images.unsplash.com/photo-1619405399517-d7fce0f13302?w=500&q=80',
+        isPremium: false,
+    },
+    {
+        id: 10,
+        model: 'Creta',
+        brand: 'Hyundai',
+        type: 'SUV',
+        fuel: 'Petrol',
+        seats: 5,
+        rating: 4.7,
+        priceDay: 1600,
+        ratePerKm: 14,
+        image: 'https://images.unsplash.com/photo-1619405399517-d7fce0f13302?w=500&q=80',
+        isPremium: false,
+    },
+];
